@@ -16,6 +16,8 @@ a loop and some ASM.
 To begin, I wrote a custom format, and then followed up with some asm to walk the format. In the ASM I pass in rcx
 as the buffer and rdx as the iteration number. 
 
+My asm function is called bruteWalk and it recieves rcx, rdx and returns a known first entry.
+
 ```bash
     int num = 0;                      
     for (int i=0; i < 100; i++) {
